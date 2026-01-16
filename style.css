@@ -1,11 +1,9 @@
-/* Reset */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* Body */
 body {
   font-family: 'Poppins', sans-serif;
   background: #0f0f0f url('https://www.transparenttextures.com/patterns/carbon-fibre.png');
@@ -14,7 +12,6 @@ body {
   padding: 0 20px;
 }
 
-/* Header */
 header {
   text-align: center;
   padding: 60px 20px;
@@ -31,7 +28,6 @@ header h1 {
   font-weight: 800;
 }
 
-/* Main Sections */
 main {
   max-width: 1000px;
   margin: 60px auto;
@@ -79,7 +75,7 @@ section p {
   line-height: 1.8;
 }
 
-/* Animated Accent Line */
+
 section::after {
   content: "";
   position: absolute;
@@ -95,7 +91,6 @@ section:hover::after {
   width: 100%;
 }
 
-/* Footer */
 footer {
   text-align: center;
   padding: 30px;
@@ -119,7 +114,6 @@ footer strong {
   font-size: 1.2rem;
 }
 
-/* Responsive */
 @media (max-width: 768px) {
   body {
     padding: 0 10px;
