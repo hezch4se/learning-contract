@@ -1,0 +1,139 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #0f0f0f url('https://www.transparenttextures.com/patterns/carbon-fibre.png');
+  color: #e0e0e0;
+  line-height: 1.8;
+  padding: 0 20px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #111, #1f1f1f);
+  border-bottom: 5px solid #ff4c29;
+  clip-path: polygon(0 0, 100% 0, 95% 100%, 5% 100%);
+}
+
+header h1 {
+  font-size: 3rem;
+  color: #ff4c29;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-weight: 800;
+}
+
+/* Main Sections */
+main {
+  max-width: 1000px;
+  margin: 60px auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
+
+section {
+  background: linear-gradient(145deg, #1a1a1a, #151515);
+  border-left: 6px solid #ff4c29;
+  padding: 35px;
+  margin-bottom: 30px;
+  border-radius: 0 20px 0 20px;
+  position: relative;
+  transition: all 0.4s ease;
+  font-family: 'Merriweather', serif;
+}
+
+section:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.7);
+}
+
+section h2 {
+  font-size: 1.9rem;
+  margin-bottom: 15px;
+  color: #ff4c29;
+  font-weight: 600;
+  text-transform: uppercase;
+  border-bottom: 2px solid #ff4c29;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+section h2:hover {
+  color: #ffa07a;
+  text-shadow: 0 0 8px rgba(255,76,41,0.7);
+}
+
+section p {
+  font-size: 1.1rem;
+  color: #cfcfcf;
+  margin-top: 10px;
+  line-height: 1.8;
+}
+
+/* Animated Accent Line */
+section::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  width: 0;
+  background: #ff4c29;
+  transition: width 0.4s ease;
+}
+
+section:hover::after {
+  width: 100%;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 30px;
+  margin-top: 60px;
+  background: linear-gradient(135deg, #111, #1f1f1f);
+  border-top: 5px solid #ff4c29;
+  clip-path: polygon(5% 0, 95% 0, 100% 100%, 0 100%);
+  font-style: italic;
+}
+
+footer p {
+  font-size: 1.1rem;
+  color: #e0e0e0;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 1px;
+}
+
+footer strong {
+  color: #ff4c29;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  body {
+    padding: 0 10px;
+  }
+  header h1 {
+    font-size: 2.2rem;
+  }
+  section {
+    padding: 20px;
+  }
+  section h2 {
+    font-size: 1.4rem;
+  }
+  section p {
+    font-size: 1rem;
+  }
+}
